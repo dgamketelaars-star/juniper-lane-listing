@@ -1,15 +1,36 @@
 # 18 Juniper Lane · property listing
 
-A single-property listing page for a family home for sale: photos, key facts, features, location and a viewing request form. It's a portfolio project; the estate agency and the listing are fictional.
+A single-property listing page for a family home for sale: photos, key facts, features, location and a viewing request.
 
-**Live demo:** https://dgamketelaars-star.github.io/juniper-lane-listing/
+> **Demo website.** The estate agency and the listing are fictional, and the phone number is a 555 number. Built as a UX and front-end portfolio project; nothing you enter is sent or stored.
+
+**[▶ View the live demo](https://dgamketelaars-star.github.io/juniper-lane-listing/)**
+
+<p align="center"><img src="docs/preview.jpg" alt="The property listing on desktop and phone, showing a modern house at dusk with price and key facts" width="860"></p>
+
+## The brief
+
+A premium home deserves more than a portal listing. The page had to present the house in a high-end way, give buyers the facts they compare on straight away, and make booking a viewing the obvious next step.
+
+## UX decisions
+
+- **Facts before the story.** Price, size, bedrooms, bathrooms, garage and lot size sit in one scannable strip directly under the hero, because that's what buyers check first.
+- **Two clear calls to action.** Book a viewing or see all photos, right in the hero.
+- **Location answered on the page.** A map with nearby schools, shops and transport, so buyers don't need to leave the page to judge the area.
+- **A viewing request, not a contact form.** The form asks for a preferred time of day, which is what the agent needs to call back.
 
 ## What's in it
 
-- **Key facts at a glance.** Price, size, bedrooms, bathrooms, garage and lot size in one scannable row.
-- **Photo gallery.** An editorial grid with a full-screen lightbox. It works with the keyboard (arrow keys, Esc), and focus returns to the photo you opened.
-- **Viewing request form.** Labelled fields, an optional preferred time, inline validation with clear messages, focus moved to the first problem, and a confirmation you can reset.
-- **Accessible.** Skip link, semantic landmarks, one `h1`, AA colour contrast, visible focus, 44 px touch targets, descriptive alt text and support for `prefers-reduced-motion`.
+- **Key facts strip:** six facts in one row, as a definition list for screen readers.
+- **Photo gallery:** six photos with a full-screen lightbox (arrow keys, Esc); focus returns to the photo you opened.
+- **Features and location:** checklist of features, OpenStreetMap map and a nearby list.
+- **Viewing request form:** inline validation and a confirmation you can reset.
+
+## Quality
+
+- **Accessible:** skip link, semantic landmarks, one `h1` per page, visible keyboard focus, AA colour contrast, 44 px touch targets, labelled form fields and support for `prefers-reduced-motion`.
+- **Tested:** key flows are checked in a real browser with Playwright on desktop and mobile widths, including keyboard use and horizontal overflow.
+- **Responsive:** designed mobile-first and checked from 390 px phones to 1440 px desktops.
 
 ## Stack
 
@@ -24,7 +45,3 @@ npm run build    # production build in dist/
 ```
 
 Every push to `main` builds and publishes the site to GitHub Pages through `.github/workflows/deploy.yml`.
-
-## Note
-
-The form does not send messages, and the phone number is a fictional 555 number.
