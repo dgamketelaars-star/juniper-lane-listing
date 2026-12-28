@@ -2,7 +2,7 @@
 
 A single-property listing page for a family home for sale: photos, key facts, features, location and a viewing request form. It's a portfolio project; the estate agency and the listing are fictional.
 
-**Live demo:** https://realestate1demo.netlify.app/
+**Live demo:** https://dgamketelaars-star.github.io/juniper-lane-listing/
 
 ## What's in it
 
@@ -19,11 +19,11 @@ React 18 · TypeScript · Vite · Tailwind CSS · Radix Dialog · lucide icons
 
 ```bash
 npm install
-npm run dev      # http://localhost:8080/
+npm run dev      # http://localhost:8080/juniper-lane-listing/
 npm run build    # production build in dist/
 ```
 
-Deployed on Netlify from `main`.
+Every push to `main` builds and publishes the site to GitHub Pages through `.github/workflows/deploy.yml`.
 
 ## Note
 
